@@ -30,6 +30,7 @@ public class DataLoader implements CommandLineRunner {
     public void run(String... args) {
         // Insert only if no data exists
         if (customerRepository.count() == 0) {
+            /**
             List<CustomerModel> customers = new ArrayList<>();
             Random random = new Random();
 
@@ -51,6 +52,7 @@ public class DataLoader implements CommandLineRunner {
             System.out.println("100 dummy customers inserted into database.");
         } else {
             System.out.println("Skipped inserting dummy data. Records already exist in database.");
+             */
         }
     }
 }
